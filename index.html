@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>클라우드와 웹 개발 학습 기록 · 초안</title>
+  <title>클라우드와 웹 개발 학습 기록 · 1차 완성본</title>
   <meta name="description" content="IAM 권한, VPC 네트워크, Markdown과 HTML을 직접 비교한 개발 학습 포트폴리오">
   <link rel="stylesheet" href="portfolio.css">
 </head>
@@ -22,22 +22,56 @@
 직접 구성한 환경과 문서 예제로 그 차이를 기록했습니다</p>
     </section>
     <section id="cases" aria-labelledby="case-title">
-      <div class="section-heading"><h2 id="case-title">실습 사례</h2><span class="edition">초안</span></div>
+      <div class="section-heading"><h2 id="case-title">실습 사례</h2><span class="edition">1차 완성본</span></div>
       <div class="cards">
         <article class="card" id="iam" aria-labelledby="iam-title">
-          <div class="card-meta"><span class="topic">AWS IAM</span><span class="meta-right"><time datetime="2026-10-30">2026년 10월 30일</time></span></div>
+          <div class="card-meta"><span class="topic">AWS IAM</span><span class="meta-right"><span class="state">✓ 실습 확인</span><time datetime="2026-10-30">2026년 10월 30일</time></span></div>
           <h3 id="iam-title">읽기와 변경 권한 비교</h3>
           <p>같은 EC2 인스턴스를 서로 다른 실습 사용자로 열어 조회와 중지 권한을 비교했습니다</p>
+          <dl class="evidence"><dt>조회와 중지</dt><dd>읽기 전용 정책으로 EC2 목록을 조회할 수 있었고 중지 요청은 거부됐습니다</dd></dl>
+          <details class="more">
+            <summary aria-label="읽기와 변경 권한 비교 상세 기록">사례 보기</summary>
+            <div class="case-body">
+              <p>사용자별 그룹 정책을 확인한 뒤 EC2 목록 조회와 인스턴스 중지를 각각 시도했습니다</p>
+              <p>읽기 권한이 있는 사용자는 목록을 볼 수 있었지만 인스턴스를 중지할 수 없었습니다<br>
+관리 권한이 있는 실습 사용자로 전환하자 같은 인스턴스를 중지할 수 있었습니다</p>
+
+              <p><a href="https://docs.aws.amazon.com/ko_kr/IAM/latest/UserGuide/access_policies.html">AWS IAM 정책과 권한</a></p>
+            </div>
+          </details>
         </article>
         <article class="card" id="vpc" aria-labelledby="vpc-title">
-          <div class="card-meta"><span class="topic">Amazon VPC</span><span class="meta-right"><time datetime="2026-10-30">2026년 10월 30일</time></span></div>
+          <div class="card-meta"><span class="topic">Amazon VPC</span><span class="meta-right"><span class="state">✓ 실습 확인</span><time datetime="2026-10-30">2026년 10월 30일</time></span></div>
           <h3 id="vpc-title">웹 서버까지의 네트워크 경로</h3>
           <p>퍼블릭·프라이빗 서브넷을 나누고 인터넷에서 웹 서버까지 요청이 도달하는 경로를 구성했습니다</p>
+          <dl class="evidence"><dt>연결 결과</dt><dd>VPC 실습의 여섯 항목에서 라우팅과 서버 구성 결과를 확인했습니다</dd></dl>
+          <details class="more">
+            <summary aria-label="웹 서버까지의 네트워크 경로 상세 기록">사례 보기</summary>
+            <div class="case-body">
+              <p>VPC와 서브넷을 만든 뒤 퍼블릭 서브넷의 기본 경로를 인터넷 게이트웨이에 연결하고 웹 서버 보안 그룹의 HTTP 규칙을 확인했습니다</p>
+              <p>라우팅과 인스턴스의 허용 규칙을 각각 확인해 웹 서버를 연결했고, VPC 실습의 여섯 평가 항목을 모두 통과했습니다</p>
+
+              <p><a href="https://docs.aws.amazon.com/ko_kr/vpc/latest/userguide/route-table-options.html">Amazon VPC 라우팅 예시</a></p>
+            </div>
+          </details>
         </article>
         <article class="card" id="web" aria-labelledby="web-title">
-          <div class="card-meta"><span class="topic">Markdown · HTML</span><span class="meta-right"><time datetime="2026-12-03">2026년 12월 3일</time></span></div>
+          <div class="card-meta"><span class="topic">Markdown · HTML</span><span class="meta-right"><span class="state">✓ 실습 확인</span><time datetime="2026-12-03">2026년 12월 3일</time></span></div>
           <h3 id="web-title">같은 소제목을 두 문법으로 쓰기</h3>
           <p>README의 소제목을 HTML로 다시 작성해 두 원문의 차이와 브라우저에서의 결과를 비교했습니다</p>
+          <dl class="evidence"><dt>표시 결과</dt><dd>Markdown을 변환한 결과와 직접 작성한 HTML은 모두 ‘실행 방법’을 2단계 제목으로 표시합니다</dd></dl>
+          <details class="more">
+            <summary aria-label="같은 소제목을 두 문법으로 쓰기 상세 기록">사례 보기</summary>
+            <div class="case-body">
+              <p>‘실행 방법’이라는 제목 앞에 두 개의 #을 붙이고, HTML에서는 같은 문장을 h2 요소로 감쌌습니다</p>
+              <p>두 가지 표기가 같은 2단계 제목을 만듭니다<br>
+실행 안내는 Markdown으로 편집하고, 메뉴와 문서 구조를 세밀하게 다룰 때는 HTML을 선택할 수 있습니다</p>
+<pre><code>## 실행 방법
+&lt;h2&gt;실행 방법&lt;/h2&gt;</code></pre>
+<p><a href="examples/heading.html">두 문법의 결과 직접 보기</a></p>
+              <p><a href="https://github.github.com/gfm/#atx-headings">GitHub Markdown 제목 문법</a></p>
+            </div>
+          </details>
         </article>
       </div>
     </section>
