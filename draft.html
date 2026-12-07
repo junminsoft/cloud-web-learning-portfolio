@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>클라우드와 웹 개발 학습 기록 · 초안</title>
+  <meta name="description" content="IAM 권한, VPC 네트워크, Markdown과 HTML을 직접 비교한 개발 학습 포트폴리오">
+  <link rel="stylesheet" href="portfolio.css">
+</head>
+<body>
+  <a class="skip" href="#main">본문으로 건너뛰기</a>
+  <header class="mast">
+    <div class="wrap">
+      <div class="identity"><strong>junminsoft</strong><span>학습 포트폴리오</span></div>
+      <nav aria-label="주요 메뉴"><a href="#cases">사례</a><a href="https://github.com/junminsoft">GitHub</a></nav>
+    </div>
+  </header>
+  <main class="wrap" id="main">
+    <section class="intro" aria-labelledby="page-title">
+      <h1 id="page-title">클라우드와 웹 개발 학습 기록</h1>
+      <p>같은 요청도 권한과 네트워크 설정에 따라 결과가 달라집니다<br>
+직접 구성한 환경과 문서 예제로 그 차이를 기록했습니다</p>
+    </section>
+    <section id="cases" aria-labelledby="case-title">
+      <div class="section-heading"><h2 id="case-title">실습 사례</h2><span class="edition">초안</span></div>
+      <div class="cards">
+        <article class="card" id="iam" aria-labelledby="iam-title">
+          <div class="card-meta"><span class="topic">AWS IAM</span><span class="meta-right"><time datetime="2026-10-30">2026년 10월 30일</time></span></div>
+          <h3 id="iam-title">읽기와 변경 권한 비교</h3>
+          <p>같은 EC2 인스턴스를 서로 다른 실습 사용자로 열어 조회와 중지 권한을 비교했습니다</p>
+        </article>
+        <article class="card" id="vpc" aria-labelledby="vpc-title">
+          <div class="card-meta"><span class="topic">Amazon VPC</span><span class="meta-right"><time datetime="2026-10-30">2026년 10월 30일</time></span></div>
+          <h3 id="vpc-title">웹 서버까지의 네트워크 경로</h3>
+          <p>퍼블릭·프라이빗 서브넷을 나누고 인터넷에서 웹 서버까지 요청이 도달하는 경로를 구성했습니다</p>
+        </article>
+        <article class="card" id="web" aria-labelledby="web-title">
+          <div class="card-meta"><span class="topic">Markdown · HTML</span><span class="meta-right"><time datetime="2026-12-03">2026년 12월 3일</time></span></div>
+          <h3 id="web-title">같은 소제목을 두 문법으로 쓰기</h3>
+          <p>README의 소제목을 HTML로 다시 작성해 두 원문의 차이와 브라우저에서의 결과를 비교했습니다</p>
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap"><span>수정 <time datetime="2026-12-03">2026년 12월 3일</time></span><a href="https://github.com/junminsoft">GitHub 프로필</a></div></footer>
+</body>
+</html>
